@@ -69,7 +69,35 @@ textarea{min-height:88px;resize:vertical}
  .queue-row{grid-template-columns:30px 1fr}.actions{grid-column:2;justify-content:flex-start;margin-top:4px}
  .member{grid-template-columns:1fr}.toolbar{align-items:flex-start}.toolbar>div:last-child{display:flex;gap:6px}
 }
-.logo-strip{display:flex;justify-content:center;align-items:center;gap:18px;margin:0 auto 22px;max-width:650px}.logo-card{background:#fff;border-radius:14px;padding:12px 18px;height:130px;display:flex;align-items:center;justify-content:center;flex:1;box-shadow:0 12px 32px rgba(0,0,0,.25);overflow:hidden}.logo-card img{display:block;max-width:100%;max-height:105px;width:auto;height:auto;object-fit:contain}@media(max-width:700px){.logo-strip{gap:9px;margin-bottom:16px}.logo-card{height:92px;padding:8px;border-radius:11px}.logo-card img{max-height:76px}}.optional{font-weight:600;color:var(--muted);font-size:11px}.played-divider{display:flex;justify-content:space-between;align-items:center;padding:24px 0 8px;border-top:1px solid var(--line);margin-top:8px}.played-divider h3{margin:0;font-size:14px;letter-spacing:.2px}.played-row{opacity:.72}</style>
+.logo-strip{display:flex;justify-content:center;align-items:center;gap:18px;margin:0 auto 22px;max-width:650px}.logo-card{background:#fff;border-radius:14px;padding:12px 18px;height:130px;display:flex;align-items:center;justify-content:center;flex:1;box-shadow:0 12px 32px rgba(0,0,0,.25);overflow:hidden}.logo-card img{display:block;max-width:100%;max-height:105px;width:auto;height:auto;object-fit:contain}@media(max-width:700px){.logo-strip{gap:9px;margin-bottom:16px}.logo-card{height:92px;padding:8px;border-radius:11px}.logo-card img{max-height:76px}}.optional{font-weight:600;color:var(--muted);font-size:11px}.played-divider{display:flex;justify-content:space-between;align-items:center;padding:24px 0 8px;border-top:1px solid var(--line);margin-top:8px}.played-divider h3{margin:0;font-size:14px;letter-spacing:.2px}.played-row{opacity:.72}/* UI option: warm live-music lounge */
+:root{--bg:#0b0909;--surface:#171112;--surface2:#211719;--line:#3a292b;--text:#faf7f4;--muted:#b8a9aa;--accent:#a92e38;--accent2:#d9a441;--green:#57d39a;--red:#ef7777;--blue:#7fa9e8;--shadow:0 22px 60px rgba(0,0,0,.38)}
+body{background:radial-gradient(circle at 50% -12%,#432124 0,#1a1113 32%,var(--bg) 68%);letter-spacing:.01em}
+.wrap{max-width:1040px;padding-top:34px}
+.logo-strip{max-width:720px;gap:22px;margin-bottom:26px}
+.logo-card{height:122px;border-radius:18px;box-shadow:0 16px 38px rgba(0,0,0,.35);border:1px solid #e7dfe0}
+.top{margin-bottom:26px;padding:18px 20px;border:1px solid #3b292b;border-radius:18px;background:rgba(19,13,14,.78);backdrop-filter:blur(8px)}
+.brand:before{background:linear-gradient(180deg,var(--accent2),#b97c24);box-shadow:0 0 28px rgba(217,164,65,.22)}
+.brand h1{font-size:32px;letter-spacing:-1px}
+.brand p{font-size:14px;color:#c7b8b9}
+.card{background:linear-gradient(180deg,rgba(32,22,24,.97),rgba(19,14,15,.98));border-color:#3b292b;border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.3)}
+.tabs{background:#100b0c;border-color:#3a292b;border-radius:14px;padding:5px}
+.tab{border-radius:10px}
+.tab.active{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(169,46,56,.25)}
+label{color:#e4d9da}
+input,textarea,select{background:#100c0d;border-color:#453336;border-radius:11px}
+input:focus,textarea:focus,select:focus{border-color:#d9a441;box-shadow:0 0 0 3px rgba(217,164,65,.12)}
+.check{background:#100c0d;border-color:#453336;border-radius:10px}
+.check:has(input:checked){border-color:#d9a441;background:#2b1e12}
+.check input{accent-color:#d9a441}
+.primary{background:linear-gradient(135deg,#b33a43,#90242e);color:#fff;box-shadow:0 8px 22px rgba(169,46,56,.22)}
+.secondary{background:#2a2022;border-color:#49383a}
+.queue-row{padding:18px 0;border-bottom-color:#302326}
+.num{color:#8f7779}
+.entry-title{font-size:16px}
+.message{border-radius:11px}
+.played-divider{border-top-color:#3a292b}
+@media(max-width:700px){.wrap{padding-top:18px}.logo-strip{gap:10px}.logo-card{height:90px;border-radius:13px}.top{padding:15px;border-radius:15px}.brand h1{font-size:26px}}
+</style>
 </head>
 <body>
 <div class="wrap">
